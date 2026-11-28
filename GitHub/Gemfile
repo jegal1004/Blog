@@ -1,0 +1,10 @@
+source "https://rubygems.org"
+
+# GitHub Pages 와 동일한 빌드 환경 (jekyll, minima, jekyll-feed, jekyll-seo-tag 포함)
+gem "github-pages", group: :jekyll_plugins
+gem "jekyll-feed"
+gem "jekyll-seo-tag"
+
+# 로컬 미리보기 (Ruby 3.x)
+gem "webrick", "~> 1.8"
+gem "tzinfo-data", platforms: [:mingw, :mswin, :x64_mingw, :jruby]

@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────
+# AI 빌더 로그 · jegal1004.github.io
+# GitHub Pages 기본 지원 구성 (추가 빌드 액션 없음)
+# ─────────────────────────────────────────────
+
+title: AI 빌더 로그
+tagline: 만들고, 부수고, 남기는 AI 실험 기록
+description: >-
+  하재용의 개인 기술 블로그. AI 에이전트와 자동화, AI 숏폼 워크플로우,
+  데이터·백테스트 연구를 직접 만들어 보며 남기는 기록입니다.
+
+url: "https://jegal1004.github.io"
+baseurl: ""
+
+# 글 주소 형식 (카테고리 이름이 한글이라 URL 에서 제외)
+permalink: /:year/:month/:day/:title/
+
+# 작성자 (minima 푸터·SEO 메타에 사용)
+author: 하재용
+
+# 테마 · 언어 · 빌드
+theme: minima
+lang: ko-KR
+timezone: Asia/Seoul
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# 헤더 메뉴
+header_pages:
+  - about.md
+
+# 홈 설정
+show_excerpts: true
+minima:
+  date_format: "%Y.%m.%d"
+
+# 소셜 링크
+github_username: jegal1004
+
+# 기본 SEO 값
+twitter:
+  card: summary

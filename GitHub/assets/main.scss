@@ -1,0 +1,75 @@
+---
+# 테마 변수를 먼저 덮어쓴 뒤 minima 를 불러옵니다.
+---
+
+$brand-color: #3454d1;
+$text-color: #24292f;
+$grey-color: #6a737d;
+
+@import "minima";
+
+/* ── 기본 타이포그래피 ───────────────────── */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+
+.post-content h2 {
+  margin-top: 2.2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #e6e8eb;
+}
+
+/* ── 헤더 ─────────────────────────────── */
+.site-header {
+  border-top: 3px solid $brand-color;
+  border-bottom: 1px solid #e6e8eb;
+}
+
+.site-title {
+  font-weight: 700;
+}
+
+/* ── 홈 ───────────────────────────────── */
+.home > p:first-child {
+  font-size: 1.15rem;
+}
+
+.home h2 {
+  margin-top: 2.4rem;
+}
+
+.post-list > li {
+  margin-bottom: 1.8rem;
+}
+
+.post-list .post-meta {
+  font-size: 0.82rem;
+  color: $grey-color;
+}
+
+.post-list .post-excerpt {
+  margin: 0.35rem 0 0;
+  color: #4b5259;
+  font-size: 0.95rem;
+}
+
+/* ── 표 ───────────────────────────────── */
+.post-content table,
+.page-content table {
+  font-size: 0.94rem;
+}
+
+/* ── 푸터 ─────────────────────────────── */
+.site-footer {
+  border-top: 1px solid #e6e8eb;
+  color: $grey-color;
+}

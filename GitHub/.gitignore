@@ -1,0 +1,17 @@
+# Jekyll 빌드 산출물
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# 번들러
+.bundle/
+vendor/
+Gemfile.lock
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
