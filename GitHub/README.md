@@ -99,4 +99,4 @@ GitHub Pages 는 한 저장소의 **루트(`/`)** 또는 **`/docs` 폴더**만 �
 ## 관련 저장소
 
 - [AI시대 생존 스터디](https://github.com/jegal1004/ai-survival-study) — 창원·김해·부산 소규모 AI 모임 커리큘럼과 회차 기록
-- [blog](https://github.com/jegal1004/blog) — 네이버·티스토리 블로그 자료를 함께 모아 둔 저장소 (이 폴더의 상위)
+- [Blog](https://github.com/jegal1004/Blog) — 네이버·티스토리 블로그 자료를 함께 모아 둔 저장소 (이 폴더의 상위)
