@@ -7,7 +7,7 @@ AI 에이전트·자동화, AI 숏폼 워크플로우, 데이터·백테스트 �
 - 테마: [minima](https://github.com/jekyll/minima) (GitHub Pages 기본 지원)
 - 빌드: 추가 GitHub Actions 없이 GitHub Pages 의 기본 Jekyll 빌드로 배포
 
-> 이 폴더는 `jegal1004/blog` 저장소 안에 준비해 둔 사본입니다(2026-11-28). 파일 구성은 배포할 때 그대로 옮기면 되도록 원래 사이트 저장소와 같게 두었고, 아래 **「이 폴더를 GitHub Pages로 배포하기」** 순서만 따라가면 사이트가 됩니다.
+> 이 폴더는 `jegal1004/Blog` 저장소 안에 준비해 둔 사본입니다(2026-11-28). 파일 구성은 배포할 때 그대로 옮기면 되도록 원래 사이트 저장소와 같게 두었고, 아래 **「이 폴더를 GitHub Pages로 배포하기」** 순서만 따라가면 사이트가 됩니다.
 
 ## 구조
 
@@ -81,7 +81,7 @@ GitHub Pages 는 한 저장소의 **루트(`/`)** 또는 **`/docs` 폴더**만 �
 `_config.yml` 의 `url` 은 이미 `https://jegal1004.github.io`, `baseurl` 은 빈 값이라 주소를 고칠 필요가 없습니다.
 같은 과정을 스크립트로 해 두었습니다 — `github/push-jegal1004-blog.sh` (저장소가 없으면 안내만 하고 멈춥니다).
 
-### 방법 B — 이 `blog` 저장소에서 공개하기
+### 방법 B — 이 `Blog` 저장소에서 공개하기
 
 이 저장소의 Pages 로 열면 주소가 `https://jegal1004.github.io/blog/...` 처럼 한 단계 깊어집니다.
 
