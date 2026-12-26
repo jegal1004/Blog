@@ -6,6 +6,7 @@
 
 | 날짜 | 제목 | 순위권 요약 | 발행 상태 |
 | --- | --- | --- | --- |
+| [2026-12-27](2026-12-27.md) | 🏆 [2026년 12월 4주차] 이번 주 GitHub에서 가장 뜨거웠던 AI 오픈소스 TOP 10 (2026-12-27) | 1위 `stablyai/orca` · 2위 `Leonxlnx/cinetic` · 3위 `google/GNM` | 원고 완성 · 발행 대기 |
 | [2026-12-20](2026-12-20.md) | 🏆 [2026년 12월 3주차] 이번 주 GitHub에서 가장 뜨거웠던 AI 오픈소스 TOP 10 (2026-12-20) | 1위 `stablyai/orca` · 2위 `heygen-com/hyperframes` · 3위 `BitterSecurity/Decepticon` | 원고 완성 · 발행 대기 |
 
 ## 발행할 때
